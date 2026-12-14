@@ -1,0 +1,4 @@
+# Production verification and rollback
+After authorized release verify deployment status and actual live URL/revision; inspect desktop/mobile, assets, console/network, relevant logs and critical user paths. Use non-destructive tests; never submit real payments or mutate production data without authorization. Report environment, commit, URL, checks, failures, previous stable deployment and rollback method. If failure stop, diagnose and propose fix or rollback; obtain authorization before production mutation unless already explicitly authorized for that exact action. Avoid repeated blind redeploys. Verify rollback result if performed. Document release and known limitations.
+
+For authorized outcome analysis, use `references/outcome-review.md` after operational verification. Keep immediate release checks separate from longer-term impact.

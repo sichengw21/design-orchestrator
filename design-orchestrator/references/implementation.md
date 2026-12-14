@@ -1,0 +1,5 @@
+## 7. Implementation and verification
+Use semantic HTML, accessible interactions, existing components and consistent tokens. Preserve functional behavior. Implement relevant loading, empty, error, focus and responsive states. Ensure controls work. For code-enabled work, render the actual implementation and inspect relevant desktop/mobile widths; run available checks and test affected interactions. Fix issues and inspect again. For an audit-only request, do not edit. For exploration, do not silently implement a direction the user has not selected if selection is requested.
+
+
+Use existing package manager and scripts. Avoid unrelated refactors, new dependencies without approval, or backend/auth/payment/database changes without explicit scope. Preserve user work. Use real content/assets or clearly marked placeholders only in previews. No fake claims or unlicensed assets. Check relevant error paths, keyboard, touch, responsive states and data integrity. Never expose secrets. Keep changes reviewable.

@@ -1,0 +1,4 @@
+# Project memory
+Use existing documentation conventions. Create only useful files: PRODUCT.md (audience/jobs/business rules), DESIGN.md (identity/tokens/motion), COMPONENTS.md (inventory/usage), REFERENCES.md (observed evidence), DECISIONS.md (approved rationale), RELEASES.md (revision, URL, checks, rollback). Keep docs concise and factual; do not store secrets. Separate global preferences, project decisions and task feedback. Record durable approved preferences only; do not promote rejected concepts or one-off feedback to global rules. Do not edit global configuration as a side effect of design work.
+
+Apply `references/preference-memory.md` when considering retention. Read prior approved records at discovery. Preserve the history of superseded decisions. Use templates/DECISIONS.md where appropriate.

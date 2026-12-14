@@ -97,4 +97,16 @@ This is an orchestration skill, not a replacement for your design tools. It disc
 
 ## Version
 
-V2.0 — initial public source release.
+V3.1 adds three levels of effort. Fast handles small local fixes. Focused checks the parts affected by a revision. Full covers substantial design work and high-risk changes. The workflow reuses verified evidence and starts with one independent reviewer across design, UX and engineering.
+
+New designs include original imagery and assets by default. Mobbin is optional and used only on explicit request. Design approval and production authorization remain separate.
+
+## Validate the package
+
+Run the static checks from the repository root with Python 3.
+
+```sh
+python3 design-orchestrator/scripts/validate.py
+```
+
+These checks cover module links, templates, routing instructions and rubric weights. They do not run live design tasks or measure usage.

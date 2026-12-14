@@ -1,0 +1,4 @@
+# Research synthesis
+For substantial projects compare 2–4 relevant products where available. Use the actual task to select them. Include supplied references. Do not delay a small fix for a comparison.
+For each, note URL, observation date, evidence type and relevant state. Compare layout and density, hierarchy, navigation, interaction feedback, imagery, conversion or task friction, and differentiation where applicable. Mark inaccessible or untested behavior unknown.
+For each adopted pattern state the user problem, supporting observation, adaptation and how to check it. Record relevant rejected patterns and why. Prefer task fit and accessibility over frequency. Select a coherent direction or present distinct options for user selection. Keep notes internal unless requested or useful for review. Use templates/REFERENCES.md when documentation is in scope.

@@ -1,0 +1,7 @@
+# Preview first
+For an existing website redesign, major change of direction, or preview-only request, build a separate local preview. Explicit source implementation requests permit direct local changes within scope. Never insert a new approval gate for routine targeted edits.
+
+1. Record the baseline and protected routes, content, data and interactions. Inspect current changes. Use an isolated directory outside the source tree. Copy only required files and licensed assets. Exclude environment files, credentials, personal data, analytics, deployment bindings and live writes. Use safe fixtures and disable submissions.
+2. Preserve real content and navigation where safe. Identify simulated behavior, external links and limitations. Keep the previous reviewed revision accessible. Assign a revision label and retain a snapshot or digest of the reviewed files including relevant uncommitted changes.
+3. Run relevant checks against the actual deliverable. Supply a working local preview or portable artifact with dependencies. Include a durable file when the local server is temporary. State what to try and what remains unverified.
+4. Stay isolated until source integration is requested. On integration recheck source drift, port only approved changes, preserve local work and compare the running project with the approved preview. Recheck flows, assets and consumers. Material deviations return to review. No remote preview without explicit permission.
