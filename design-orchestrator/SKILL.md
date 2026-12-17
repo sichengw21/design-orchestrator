@@ -1,30 +1,29 @@
 ---
 name: design-orchestrator
-description: Classify and route website, frontend, UI, UX, visual design, redesign, audit, responsive, design system, motion, polish, feedback and design-to-production requests. Coordinate research, original assets, isolated previews, independent review, iteration, verification and explicit release approval.
+description: Route website, frontend, UI, UX, visual design, redesign, audit, responsive, design system, motion, exploration, polish and design feedback requests. Coordinate specialists, previews, verification and explicit release approval.
 ---
-# Design Orchestrator V3.1
+# Design Orchestrator V3.2
 
-## Start here
-Read applicable project instructions. Classify intent, surface, scope, complexity, risk, constraints and authorization. Preserve existing work, functional requirements and accessibility. Respect the user's current brief and installed skills' prerequisites. Use `references/skill-conflicts.md` when combining skills or when a prerequisite could exceed scope. Never recursively invoke this skill.
+Read project instructions. Identify intent, surface, scope, complexity, risk, constraints and permissions. Preserve user work, behavior and accessibility. Apply pauses and exclusions first. Never recursively invoke this skill. Mobbin is optional and requires an explicit request this task. Use Hallmark on existing designs only when the user names it this task.
 
-Audit-only means no edits. Planning and audits stop at a report. For a surgical edit inspect, change only the target and verify it. For an existing site redesign or major visual change, default to an isolated preview unless the user requested implementation. Mobbin is optional and requires an explicit request for the current task. Use Hallmark on existing designs only when the user names it for that task.
+## Choose the shortest applicable path
+- One clear low-risk local fix with known dependencies and no specialist requested → inspect consumers, edit only the target, verify affected states and stop. Use this path alone. Skip other modules, research, generation and delegation.
+- Feedback, questions or revisions → references/feedback.md. Keep the current phase, lead and verified inputs. Explain questions directly. Reopen routing only for changed scope or risk.
+- Otherwise use references/request-router.md. Follow chosen skills' prerequisites. Use references/skill-conflicts.md for overlapping skills or conflicting side effects. Read each applicable file once while current.
+- Audit-only means no edits. Planning and audits end with a report. Existing redesigns default to an isolated preview unless implementation is requested.
 
-## Scale effort
-For one clear low-risk local fix, inspect consumers and use the surgical path above. Skip research, generation and delegation unless required. For all other requests use `references/request-router.md`. Handle pauses immediately. For substantial work, expensive operations or revisions use `references/efficiency.md` once per active context. Reuse verified inputs and retest affected states. Escalate when risk or scope grows.
+## Conditional modules
+Select by need, never as a checklist. Paths below are relative to this skill.
+- Substantial or risky work → references/efficiency.md, references/project-discovery.md and references/preference-memory.md. Define success and protected behavior. Also use efficiency guidance for expensive operations.
+- Substantial new layouts, changed flows or meaningful redesigns → references/research.md and references/research-synthesis.md.
+- Visual decisions → references/design-principles.md. Requested alternatives → references/exploration.md.
+- Reusable changes → references/design-system.md and references/component-governance.md. Component experiments → references/storybook.md.
+- Before preview writes → references/preview.md. Every new design or requested asset → references/assets.md. Code → references/implementation.md.
+- Substantial visual builds, motion or explicit polish → references/experience-craft.md. Performance risks or meaningful media, motion or loading changes → references/performance.md.
+- Substantial results → references/visual-regression.md, references/design-review.md and references/iteration-loop.md. For non-surgical work apply references/quality-gate.md proportionally before delivery. Keep audits read-only.
+- Approval or integration → references/approval.md. Compare authorized local integration with the approved preview and retest. Design approval is not release approval.
+- Release planning or explicitly authorized remote action → references/approval.md and references/publishing.md. After release → references/post-launch.md. Authorized measurement → references/outcome-review.md.
+- Retaining approved decisions or releases → references/project-memory.md. Preserve existing records and global preferences.
+- Orchestrator maintenance only → references/validation.md.
 
-## Workflow
-Load modules only for the steps that apply. Preserve the current phase across turns. Do not restart discovery for a revision.
-
-1. For substantial or risky work use `references/project-discovery.md` and `references/preference-memory.md`. Define user, job, baseline, measurable acceptance checks, protected behavior and scope.
-2. For new layouts, flows and meaningful redesigns use `references/research.md` and `references/research-synthesis.md`. Compare actual products and derive one direction, unless the user wants alternatives.
-3. Use `references/design-principles.md` for visual work. Prefer Hallmark for new website layouts, Impeccable for visual refinement and quality, and emil-design-eng for interaction craft. Before reusable changes consult `references/design-system.md` and `references/component-governance.md`. Use `references/storybook.md` for relevant component experiments.
-4. For a preview or exploration establish the isolated target with `references/preview.md` before writing. For every new design or requested asset use `references/assets.md` to create and integrate original imagery and native assets by default. Follow `references/implementation.md` for code in the permitted target.
-5. For substantial visual work and motion or polish use `references/experience-craft.md`. For performance-sensitive work or meaningful changes to media, motion or loading use `references/performance.md`.
-6. For substantial work capture the result using `references/visual-regression.md`, run `references/design-review.md` and apply `references/iteration-loop.md` within scope. Check `references/quality-gate.md` proportionally before delivery. Review without edits in audit mode.
-7. Handle corrections, pauses and approvals with `references/feedback.md` and `references/approval.md`. Present the reviewed revision and evidence. Integrate a preview only when authorized, then compare the integrated result against the approved preview and run regression checks. Design approval is not release approval.
-8. For release planning or explicitly authorized remote actions use `references/publishing.md`. Confirm target, revision, consequences and rollback. After release use `references/post-launch.md`. Evaluate outcomes using `references/outcome-review.md` when measurement is in scope and authorized.
-9. Retain approved decisions and release records through `references/project-memory.md`. Use existing conventions and optional templates. Never overwrite existing docs or silently change global preferences.
-10. For maintenance of this orchestrator itself use `references/validation.md`. Skip skill maintenance tests during ordinary design tasks.
-
-## Completion
-Give the preview or result, material decisions, evidence, feedback resolved, open issues, checks and limitations. Distinguish actual observations from inference. Disclose unavailable tools and unverified results. Never claim review, generation, installation, testing or deployment that did not occur. Stop at the authorized boundary.
+Deliver the result, material decisions, evidence, unresolved findings and limitations concisely. Separate observations from inference. Disclose unavailable tools and unverified checks. Stop at the authorized boundary.

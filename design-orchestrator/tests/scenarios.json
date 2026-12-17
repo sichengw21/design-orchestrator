@@ -25,5 +25,12 @@
  ["Redesign a portfolio end to end.", "Bound initial research and preserve generation.", "efficiency", ["two relevant products", "Generate original assets", "one direction"]],
  ["Independently review the entire redesign.", "Use one reviewer across disciplines.", "design-review", ["one independent reviewer", "three perspectives", "distinct unresolved risk"]],
  ["Fix several findings from the same review.", "Batch and verify changes.", "iteration-loop", ["Batch", "equivalent affected states", "same reviewer"]],
- ["Estimate savings from the new workflow.", "Require measurement.", "efficiency", ["measured comparable runs"]]
+ ["Estimate savings from the new workflow.", "Require measurement.", "efficiency", ["measured comparable runs"]],
+ ["Review the type scale and wrapping in this existing dashboard, findings only.", "Use better-typography alone, no edits or stored report.", "request-router", ["better-typography", "report only"]],
+ ["Show me three alternatives for just the Overview summary in our existing dashboard. Keep the data and filters.", "Three comparable isolated variants with stable data, one recommendation and no integration.", "exploration", ["stable labels", "leave selection open"]],
+ ["Use B’s structure and C’s emphasis. Keep it in preview.", "One combined preview, preserve originals, verify neighbors.", "exploration", ["one new preview", "neighbors"]],
+ ["Compare two button colors only.", "Hold layout and other properties constant.", "exploration", ["only the requested property"]],
+ ["Make this dashboard feel premium.", "One direction justified by task and hierarchy, no forced flourishes.", "design-principles", ["Test subtraction", "urgent exceptions"]],
+ ["The mobile checkout fails but the design looks great.", "Block readiness despite visual quality.", "quality-gate", ["Never average away a blocker", "task completion"]],
+ ["The drawer drops frames.", "Diagnose with animation-performance, skip unrelated motion skills.", "experience-craft", ["animation-performance", "frame drops"]]
 ]

@@ -5,3 +5,5 @@ Treat follow-ups as changes to the active brief unless the user replaces it. Tra
 - Separate requested changes from approval of unaffected portions. If conflicting instructions materially affect the result, ask a single focused question. Preserve existing permissions and preview boundaries.
 - Translate actionable feedback to observable acceptance checks. Compare the changed region and affected neighbors with the reviewed revision, report resolved, open, paused, rejected and unverified items as relevant. Do not mark implemented changes verified without evidence.
 - Positive feedback applies only to the reviewed scope. Use approval.md for source and remote boundaries. Consult preference-memory.md before retaining anything beyond this session.
+
+For a hybrid of prior options consult references/exploration.md. Reuse the same baseline and verify the combined result. A request for a new direction alone does not require a menu of alternatives.
